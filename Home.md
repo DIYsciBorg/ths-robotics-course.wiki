@@ -12,7 +12,7 @@ Season 1: Introduction to robotics
    7. Contest: Dead Reckoning
 
 
-Season 2:
+Season 2: 
    1. Getting to grips with timing: Time strategy, Using interrupts, timers and task scheduling
    2. Dead Reckoning revisited: Odometry
    3. Speed and Power: Wheels, Motors, H-Bridges, Steppers, Gears
