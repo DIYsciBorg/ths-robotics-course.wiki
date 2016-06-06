@@ -4,12 +4,12 @@ The course is divided into "Seasons" which covers from beginner to advanced leve
 
 **Season 1: Introduction to robotics**
    1. [[Introduction to Arduino|intro-Arduino]]
-   2. What is a servo? How does it work? Let's HACK IT!
-   3. Building your base: Power issues and first 'drive'
-   4. Adding a sensor: Ultrasonic sensor and the 'Goldilocks' behavior
-   5. Taking command: Using the IR remote to operate your robot
+   2. [[What is a servo?|Sevos]] How does it work? Let's HACK IT!
+   3. [[Building your base|robot Base]]: Power issues and first 'drive'
+   4. [[Ultrasonic sensor|ultrasonic]] and the 'Goldilocks' behavior
+   5. [[IR remote|IRremote]] to operate your robot
    6. Contest preparation: Putting it all together
-   7. Contest: Dead Reckoning
+   7. [[Contest: Dead Reckoning|contestDR]]
 
 
 **Season 2: Intermediate**
