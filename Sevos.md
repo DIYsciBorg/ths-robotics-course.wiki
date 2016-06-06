@@ -14,6 +14,6 @@ Homework 1:
 
 Homework 2:
 * Write a sketch that will drive both wheels forward
-HINTS:
-1. Compartmentalize with functions! Make a function to drive forward. Another to stop.
-2. Stop servo chatter by using detach.servo() and attach.servo() properly.
+<br>HINTS:
+  1. Compartmentalize with functions! Make a function to drive forward. Another to stop.
+  2. Stop servo chatter by using detach.servo() and attach.servo() properly.
