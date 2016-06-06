@@ -3,13 +3,13 @@
 The course is divided into "Seasons" which covers from beginner to advanced levels. Most lessons have homework assignments to be completed between lessons.
 
 **Season 1: Introduction to robotics**
-   1. [[Introduction to Arduino|intro-Arduino]]
-   2. [[What is a servo?|Servos]] How does it work? Let's HACK IT!
-   3. [[Building your base|robot Base]]: Power issues and first 'drive'
-   4. [[Ultrasonic sensor|ultrasonic]] and the 'Goldilocks' behavior
-   5. [[IR remote|IR remote]] to operate your robot
+   1. [[Introduction to Arduino|1.01: Intro to Arduino]]
+   2. [[What is a servo?|1.02: Servos]] How does it work? Let's HACK IT!
+   3. [[Building your base|1.03: Robot Base]]: Power issues and first 'drive'
+   4. [[Ultrasonic sensor|1.04: Ultrasonic]], measuring distance and the 'Goldilocks' behavior
+   5. [[IR remote|1.05: IR remote]] to operate your robot
    6. Contest preparation: Putting it all together
-   7. [[Contest: Dead Reckoning|Dead Reckoning]]
+   7. [[Contest: Dead Reckoning|1.06: Dead Reckoning]]
 
 
 **Season 2: Intermediate**
