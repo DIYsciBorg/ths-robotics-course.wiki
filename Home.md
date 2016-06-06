@@ -13,7 +13,7 @@ The course is divided into "Seasons" which covers from beginner to advanced leve
 
 
 **Season 2: Intermediate**
-   1. Getting to grips with timing: Time strategy, Using interrupts, timers and task scheduling
+   1. [[Getting to grips with timing|2.01: Robot Timing]]: Time strategy, Using interrupts, timers and task scheduling
    2. Dead Reckoning revisited: Odometry
    3. Speed and Power: Wheels, Motors, H-Bridges, Steppers, Gears
    4. Behaviors: Search for the ball, Find the goal, Play to win
