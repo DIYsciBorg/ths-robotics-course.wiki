@@ -4,7 +4,7 @@ The course is divided into "Seasons" which covers from beginner to advanced leve
 
 **Season 1: Introduction to robotics**
    1. [[Introduction to Arduino|intro-Arduino]]
-   2. [[What is a servo?|Sevos]] How does it work? Let's HACK IT!
+   2. [[What is a servo?|Servos]] How does it work? Let's HACK IT!
    3. [[Building your base|robot Base]]: Power issues and first 'drive'
    4. [[Ultrasonic sensor|ultrasonic]] and the 'Goldilocks' behavior
    5. [[IR remote|IR remote]] to operate your robot
