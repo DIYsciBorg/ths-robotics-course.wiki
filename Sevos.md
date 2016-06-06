@@ -1,4 +1,4 @@
-## Servos ## 
+# Servos
 * Servo library
 * Sweep
 * How does it work?
