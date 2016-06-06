@@ -7,9 +7,9 @@ The course is divided into "Seasons" which covers from beginner to advanced leve
    2. [[What is a servo?|Sevos]] How does it work? Let's HACK IT!
    3. [[Building your base|robot Base]]: Power issues and first 'drive'
    4. [[Ultrasonic sensor|ultrasonic]] and the 'Goldilocks' behavior
-   5. [[IR remote|IRremote]] to operate your robot
+   5. [[IR remote|IR remote]] to operate your robot
    6. Contest preparation: Putting it all together
-   7. [[Contest: Dead Reckoning|contestDR]]
+   7. [[Contest: Dead Reckoning|Dead Reckoning]]
 
 
 **Season 2: Intermediate**
