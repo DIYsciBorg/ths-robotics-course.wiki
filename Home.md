@@ -1,8 +1,8 @@
-Welcome to the ths-robotics-course wiki!
+**Welcome to the ths-robotics-course wiki!**
 
 The course is divided into "Seasons" which covers from beginner to advanced levels. Most lessons have homework assignments to be completed between lessons.
 
-Season 1: Introduction to robotics
+**Season 1: Introduction to robotics**
    1. Introduction to Arduino
    2. What is a servo? How does it work? Let's HACK IT!
    3. Building your base: Power issues and first 'drive'
@@ -12,17 +12,17 @@ Season 1: Introduction to robotics
    7. Contest: Dead Reckoning
 
 
-Season 2: 
+**Season 2: Intermediate**
    1. Getting to grips with timing: Time strategy, Using interrupts, timers and task scheduling
    2. Dead Reckoning revisited: Odometry
    3. Speed and Power: Wheels, Motors, H-Bridges, Steppers, Gears
    4. Behaviors: Search for the ball, Find the goal, Play to win
-   5. Soccerbot Build
-   6. Soccerbot Software
+   5. Soccer-bot Build
+   6. Soccer-bot Software
    7. Contest: Soccer
 
-Season 3:
-   1. Goodby Arduino. Hello  ..  ?  Maybe we should work together!
+**Season 3: High-level control**
+   1. Goodby Arduino. Hello PC?  Maybe we should work together!
    2. Getting to know Linux
    3. Who is ROS and what does he do?
    4. 
@@ -30,6 +30,15 @@ Season 3:
    6. 
    7. 
 
-
+Soccer-bot links
 http://www.drgraeme.net/DrGraeme-free-NXT-G-tutorials/Ch108/SoccerGenIINXTG/Soccer%20Mat/SoccerMat.htm
 http://www.hitechnic.com/products
+
+Books of Reference:
+* Carl Lunt: "Build your own robot!"  http://www.amazon.com/Build-Your-Robot-Karl-Lunt/dp/1568811020/ref=sr_1_1?ie=UTF8&qid=1465227791&sr=8-1&keywords=Lunt+build+your+own+robot
+
+* Myke Predko: "Robot DNA Series: Programming robot controllers"  http://www.amazon.com/Programming-Robot-Controllers-Myke-Predko/dp/0071408517/ref=sr_1_fkmr0_1?ie=UTF8&qid=1465227989&sr=8-1-fkmr0&keywords=robot+DNA+series
+
+* Clark / Owings: "Robot DNA Series: Building robot drive trains"  http://www.amazon.com/Building-Robot-Drive-Trains-Robotics/dp/0071408509/ref=pd_sim_14_2?ie=UTF8&dpID=51JOXWeDG-L&dpSrc=sims&preST=_AC_UL160_SR104%2C160_&refRID=1N8X32FDMN0C3C4RNQ61
+
+
