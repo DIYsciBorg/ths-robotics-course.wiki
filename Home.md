@@ -3,7 +3,7 @@
 The course is divided into "Seasons" which covers from beginner to advanced levels. Most lessons have homework assignments to be completed between lessons.
 
 **Season 1: Introduction to robotics**
-   1. Introduction to Arduino
+   1. [[Introduction to Arduino|intro-Arduino]]
    2. What is a servo? How does it work? Let's HACK IT!
    3. Building your base: Power issues and first 'drive'
    4. Adding a sensor: Ultrasonic sensor and the 'Goldilocks' behavior
