@@ -30,11 +30,11 @@ The course is divided into "Seasons" which covers from beginner to advanced leve
    6. 
    7. 
 
-Soccer-bot links
-http://www.drgraeme.net/DrGraeme-free-NXT-G-tutorials/Ch108/SoccerGenIINXTG/Soccer%20Mat/SoccerMat.htm
-http://www.hitechnic.com/products
+**Soccer-bot links**
+* http://www.drgraeme.net/DrGraeme-free-NXT-G-tutorials/Ch108/SoccerGenIINXTG/Soccer%20Mat/SoccerMat.htm
+* http://www.hitechnic.com/products
 
-Books of Reference:
+**Books of Reference:**
 * Carl Lunt: "Build your own robot!"  http://www.amazon.com/Build-Your-Robot-Karl-Lunt/dp/1568811020/ref=sr_1_1?ie=UTF8&qid=1465227791&sr=8-1&keywords=Lunt+build+your+own+robot
 
 * Myke Predko: "Robot DNA Series: Programming robot controllers"  http://www.amazon.com/Programming-Robot-Controllers-Myke-Predko/dp/0071408517/ref=sr_1_fkmr0_1?ie=UTF8&qid=1465227989&sr=8-1-fkmr0&keywords=robot+DNA+series
