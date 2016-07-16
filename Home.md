@@ -14,11 +14,11 @@ The course is divided into "Seasons" which covers from beginner to advanced leve
 
 **Season 2: Intermediate**
    1. [[Getting to grips with timing|2.01: Robot Timing]]: Time strategy, Using interrupts, timers and task scheduling
-   2. [[Bumpers|2.01.2: Bumpers]]: Building bump switches and working with hardware interrupts
-   3. [[Odometry|2.02: Odometry]]: Dead Reckoning revisited
-   4. [[Locomotion|2.03: Locomotion]]: Exploring other options; Motors, H-Bridges, Steppers, Gears
-   5. [[Soccer Behaviors|2.04 Soccer Behaviors]]: Search for the ball, Find the goal, Play to win
-   6. [[More Sensors|2.05 More Sensors]]
+   2. [[Bumpers|2.02: Bumpers]]: Building bump switches and working with hardware interrupts
+   3. [[Odometry|2.03: Odometry]]: Dead Reckoning revisited
+   4. [[Locomotion|2.04: Locomotion]]: Exploring other options; Motors, H-Bridges, Steppers, Gears
+   5. [[Soccer Behaviors|2.05 Soccer Behaviors]]: Search for the ball, Find the goal, Play to win
+   6. [[More Sensors|2.06 More Sensors]]
    7. Soccer-bot Build
    8. Soccer-bot Software
    9. Contest: Soccer
