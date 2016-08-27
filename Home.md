@@ -15,7 +15,7 @@ The course is divided into "Seasons" which covers from beginner to advanced leve
 **Season 2: Intermediate**
    1. [[Getting to grips with timing|2.01: Robot Timing]]: Time strategy, Using interrupts, timers and task scheduling
    2. [[Bumpers|2.02: Bumpers]]: Building bump switches and working with hardware interrupts
-   3. [[Photo-Interrupters|2.03: Odometry]]: Dead Reckoning revisited
+   3. [[Photo Interrupters|2.03-Photo-Interrupters]]: How optical sensors work. Build a sensor bar for line following.
 
 Future plans
    * [[Locomotion|2.04: Locomotion]]: Exploring other options; Motors, H-Bridges, Steppers, Gears
